@@ -1,6 +1,6 @@
 import type { GameMessage, StoryResponse } from "./types";
 
-export async function fetchSTory(
+export async function fetchStory(
   messages: GameMessage[],
 ): Promise<StoryResponse> {
   const response = await fetch("/api/story", {
